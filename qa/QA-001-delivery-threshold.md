@@ -18,4 +18,4 @@
 | Delivery | ₹50.00 | ₹0.00 | ₹50.00 |
 | Total | ₹1,130.00 | ₹1,080.00 | ₹1,130.00 |
 
-The lab's defect mode compares ₹1,200.00, not ₹1,080.00, against the threshold. The automated regression test exercises normal behavior; a separately labeled test demonstrates the seeded result. See [run evidence](verification.md).
+The lab's defect mode compares ₹1,200.00, not ₹1,080.00, against the threshold. The same release-gate assertion was executed against both paths. It failed on the seeded fixture and passed on the fixed fixture. [Run evidence and screenshots](verification.md).

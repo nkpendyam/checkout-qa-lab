@@ -33,14 +33,14 @@ npm.cmd test
 Remove-Item Env:PW_CHANNEL
 ```
 
-This repository has 6 expected-behavior tests and 1 separately named defect reproduction test. Seven passing tests means the correct path passed and the deliberately broken path reproduced its documented wrong result, not that the seeded defect is acceptable.
+The baseline suite has nine tests, including a mobile emulation smoke test, a release gate, and a separately named reproduction of the seeded defect. The release gate was run against both paths: it failed on the seeded fixture and passed on the fixed fixture. See the verification record for commands and screenshots.
 
 ## Scope
 
 - [Requirements and 12 manual test cases](qa/manual-test-matrix.md)
 - [Bug report QA-001](qa/QA-001-delivery-threshold.md)
 - [Observed run results](qa/verification.md)
-- Browser coverage is Chromium-family only; no payment integration, mobile device coverage, load testing, or formal accessibility audit is claimed.
+- [Release decision and open risks](qa/release-summary.md)
 
 ## Interview walkthrough
 
