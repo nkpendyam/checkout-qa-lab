@@ -1,0 +1,13 @@
+{
+  "name": "checkout-qa-lab",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
