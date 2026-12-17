@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout QA Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><p class="kicker">LOCAL PRACTICE FIXTURE</p><h1>Checkout QA Lab</h1><p>A mock store. No payments, accounts, or customer information.</p><p id="mode" hidden>Seeded defect mode: delivery uses the pre-discount subtotal.</p></header>
+    <section aria-labelledby="product-title">
+      <h2 id="product-title">Desk notebook</h2>
+      <p>₹300.00 per notebook</p>
+      <button id="add" type="button">Add notebook to cart</button>
+    </section>
+    <section aria-labelledby="cart-title">
+      <h2 id="cart-title">Cart</h2>
+      <p id="empty">Your cart is empty.</p>
+      <form id="quantity-form" hidden novalidate>
+        <label for="quantity">Quantity (1–5)</label>
+        <input id="quantity" type="number" min="1" max="5" step="1" required>
+        <button type="submit">Update quantity</button>
+        <button type="button" id="remove">Remove notebook</button>
+      </form>
+      <form id="promo-form" hidden>
+        <label for="promo">Promo code</label>
+        <input id="promo" type="text" autocomplete="off" placeholder="SAVE10">
+        <button type="submit">Apply promo</button>
+      </form>
+      <dl>
+        <div><dt>Subtotal</dt><dd id="subtotal">₹0.00</dd></div>
+        <div><dt>Discount</dt><dd id="discount">₹0.00</dd></div>
+        <div><dt>Delivery</dt><dd id="delivery">₹0.00</dd></div>
+        <div class="total"><dt>Total</dt><dd id="total">₹0.00</dd></div>
+      </dl>
+      <p class="hint">Delivery costs ₹50 unless the subtotal after discounts is at least ₹1,100.</p>
+      <button id="checkout" type="button" disabled>Place demo order</button>
+      <p id="feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>
+
